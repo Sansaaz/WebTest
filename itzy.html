@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITZY — Fan Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body style="font-family: Arial, sans-serif; background: linear-gradient(135deg, #add8e6 0%, #eff4fc 100%); min-height: 100vh;">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#" style="font-style: italic; font-size: 1.5rem;">itzy</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase small fw-semibold">
+                    <li class="nav-item"><a class="nav-link px-3" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#profile">Members Profile</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#history">History</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#album">Music Album</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HOME / CAROUSEL -->
+    <section id="home">
+        <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="1.png" class="d-block w-100" alt="ITZY 1" style="height: 40vw; max-height: 550px; min-height: 220px; object-fit: cover;">
+                </div>
+                <div class="carousel-item">
+                    <img src="2.png" class="d-block w-100" alt="ITZY 2" style="height: 40vw; max-height: 550px; min-height: 220px; object-fit: cover;">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        <!-- Caption -->
+        <div class="text-end px-4 py-2">
+            <p class="mb-0 text-muted" id="carouselCaption">Yuna, Chaeryoung, Ryujin, Lia, Yeji</p>
+        </div>
+
+        <!-- Social Media Icons -->
+        <div class="container py-4">
+            <div class="d-flex gap-4 align-items-center flex-wrap">
+                <a href="https://www.facebook.com/OfficialItzy" target="_blank" class="text-dark fs-2"><i class="bi bi-facebook"></i></a>
+                <a href="https://www.tiktok.com/@itzyofficial" target="_blank" class="text-dark fs-2"><i class="bi bi-tiktok"></i></a>
+                <a href="https://youtube.com/@itzy" target="_blank" class="text-dark fs-2"><i class="bi bi-youtube"></i></a>
+                <a href="https://open.spotify.com/artist/2KC9Qb60EaY0kW4eH68vr3" target="_blank" class="text-dark fs-2"><i class="bi bi-spotify"></i></a>
+                <a href="https://www.instagram.com/itzy.all.in.us" target="_blank" class="text-dark fs-2"><i class="bi bi-instagram"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- MEMBERS PROFILE -->
+    <section id="profile" class="container py-5 text-center">
+        <h2 class="mb-5 fw-bold" style="font-style: italic;">Members Profile</h2>
+        <div class="row g-4 justify-content-center">
+
+            <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
+                <div class="card border-0 shadow-sm" style="max-width: 322px;">
+                    <a href="https://www.instagram.com/iamfinethankyouandryu" target="_blank">
+                        <img src="ryujin.png" class="card-img-top" alt="Ryujin" style="height: 384px; object-fit: cover; width: 100%;">
+                    </a>
+                    <div class="card-body bg-white text-start">
+                        <h5 class="card-title text-uppercase fw-bold text-center border-bottom pb-2">Ryujin</h5>
+                        <p class="card-text small text-muted">
+                            <strong>Full Name:</strong> Shin Ryujin<br>
+                            <strong>Hangul:</strong> 신류진<br>
+                            <strong>Born:</strong> 17 April 2001
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
+                <div class="card border-0 shadow-sm" style="max-width: 322px;">
+                    <a href="https://www.instagram.com/yezyizhere" target="_blank">
+                        <img src="yeji.png" class="card-img-top" alt="Yeji" style="height: 384px; object-fit: cover; width: 100%;">
+                    </a>
+                    <div class="card-body bg-white text-start">
+                        <h5 class="card-title text-uppercase fw-bold text-center border-bottom pb-2">Yeji</h5>
+                        <p class="card-text small text-muted">
+                            <strong>Full Name:</strong> Hwang Yeji<br>
+                            <strong>Hangul:</strong> 황예지<br>
+                            <strong>Born:</strong> 26 May 2000
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
+                <div class="card border-0 shadow-sm" style="max-width: 322px;">
+                    <a href="https://www.instagram.com/chaerrry0" target="_blank">
+                        <img src="chaeryoung.png" class="card-img-top" alt="Chaeryeong" style="height: 384px; object-fit: cover; width: 100%;">
+                    </a>
+                    <div class="card-body bg-white text-start">
+                        <h5 class="card-title text-uppercase fw-bold text-center border-bottom pb-2">Chaeryeong</h5>
+                        <p class="card-text small text-muted">
+                            <strong>Full Name:</strong> Lee Chaeryeong<br>
+                            <strong>Hangul:</strong> 이채령<br>
+                            <strong>Born:</strong> 5 June 2001
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
+                <div class="card border-0 shadow-sm" style="max-width: 322px;">
+                    <a href="https://www.instagram.com/lia_loves___" target="_blank">
+                        <img src="lia.png" class="card-img-top" alt="Lia" style="height: 384px; object-fit: cover; width: 100%;">
+                    </a>
+                    <div class="card-body bg-white text-start">
+                        <h5 class="card-title text-uppercase fw-bold text-center border-bottom pb-2">Lia</h5>
+                        <p class="card-text small text-muted">
+                            <strong>Full Name:</strong> Choi Jisu<br>
+                            <strong>Hangul:</strong> 최지수<br>
+                            <strong>Born:</strong> 21 July 2000
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
+                <div class="card border-0 shadow-sm" style="max-width: 322px;">
+                    <a href="https://www.instagram.com/igotyuandme" target="_blank">
+                        <img src="yuna.png" class="card-img-top" alt="Yuna" style="height: 384px; object-fit: cover; width: 100%;">
+                    </a>
+                    <div class="card-body bg-white text-start">
+                        <h5 class="card-title text-uppercase fw-bold text-center border-bottom pb-2">Yuna</h5>
+                        <p class="card-text small text-muted">
+                            <strong>Full Name:</strong> Shin Yuna<br>
+                            <strong>Hangul:</strong> 신유나<br>
+                            <strong>Born:</strong> 9 December 2003
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- HISTORY -->
+    <section id="history" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4 fw-bold" style="font-style: italic;">History</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-10">
+                    <div class="bg-white bg-opacity-75 rounded-4 p-4 p-md-5 shadow-sm">
+                        <ul class="list-unstyled mb-0">
+                            <li class="mb-4">
+                                <p class="fw-bold mb-1">• 2019</p>
+                                <p class="mb-0">Itzy debut resmi pada 12 Februari 2019 di bawah naungan JYP Entertainment dengan single "DALLA DALLA". Lagu ini langsung sukses besar dan menarik perhatian publik berkat konsep self-love yang kuat.</p>
+                            </li>
+                            <li class="mb-4">
+                                <p class="fw-bold mb-1">• 2020</p>
+                                <p class="mb-0">Itzy meraih berbagai penghargaan "Rookie of the Year" di ajang besar seperti MAMA dan Seoul Music Awards. Lagu seperti "ICY" dan "WANNABE" semakin memperkuat popularitas mereka.</p>
+                            </li>
+                            <li class="mb-4">
+                                <p class="fw-bold mb-1">• 2021</p>
+                                <p class="mb-0">Itzy merilis album "CRAZY IN LOVE" dengan lagu utama "LOCO", menunjukkan perkembangan konsep dan kualitas musik yang semakin matang.</p>
+                            </li>
+                            <li class="mb-4">
+                                <p class="fw-bold mb-1">• 2022</p>
+                                <p class="mb-0">Itzy mengadakan tur dunia pertama mereka berjudul "CHECKMATE", memperluas jangkauan internasional dan memperkuat fanbase global (Midzy).</p>
+                            </li>
+                            <li class="mb-4">
+                                <p class="fw-bold mb-1">• 2023</p>
+                                <p class="mb-0">Melalui album "KILL MY DOUBT" dan lagu "CAKE", Itzy mengeksplorasi konsep yang lebih playful namun tetap mempertahankan identitas percaya diri mereka.</p>
+                            </li>
+                            <li class="mb-0">
+                                <p class="fw-bold mb-1">• 2024–Sekarang</p>
+                                <p class="mb-0">Itzy terus aktif merilis karya dan tampil di berbagai event internasional, mempertahankan posisinya sebagai girl group generasi ke-4 yang berpengaruh.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MUSIC ALBUM -->
+    <section id="album" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold" style="font-style: italic;">Music Album</h2>
+            <div class="row g-4 justify-content-center">
+
+                <!-- 1 -->
+                <div class="col-6 col-md-4 col-lg-2 text-center">
+                    <a href="https://open.spotify.com/album/7Mxbav9clZ3AVDKThwwgXS?si=8Q8rDOmpR6K-tNBx_9XYdA" target="_blank">
+                        <img src="different.jpg" class="img-fluid rounded shadow-sm" alt="IT'z Different" style="height: 25vw; max-height: 160px; min-height: 90px; object-fit: cover; width: 100%;">
+                    </a>
+                    <p class="mt-2 small fw-semibold">2019</p>
+                </div>
+
+                <!-- 2 -->
+                <div class="col-6 col-md-4 col-lg-2 text-center">
+                    <a href="https://open.spotify.com/album/5Xb03XAF2LoaMqbM38H9eB?si=e8NNRRz3RdGUTZBMuxcIyQ" target="_blank">
+                        <img src="icy.jpg" class="img-fluid rounded shadow-sm" alt="IT'z ICY" style="height: 25vw; max-height: 160px; min-height: 90px; object-fit: cover; width: 100%;">
+                    </a>
+                    <p class="mt-2 small fw-semibold">2019</p>
+                </div>
+
+                <!-- 3 -->
+                <div class="col-6 col-md-4 col-lg-2 text-center">
+                    <a href="https://open.spotify.com/album/5NN55LKbjzX16a7Uf8u7Os?si=ktELCvhMSjmoOXo5UHYlgw" target="_blank">
+                        <img src="not shy.jpg" class="img-fluid rounded shadow-sm" alt="Not Shy" style="height: 25vw; max-height: 160px; min-height: 90px; object-fit: cover; width: 100%;">
+                    </a>
+                    <p class="mt-2 small fw-semibold">2020</p>
+                </div>
+
+                <!-- 4 -->
+                <div class="col-6 col-md-4 col-lg-2 text-center">
+                    <a href="https://open.spotify.com/album/7ynKAohxfwPUZzvU8f1p1U?si=kudB0XA9Rk-VASk25NcPSg" target="_blank">
+                        <img src="itsme.jpg" class="img-fluid rounded shadow-sm" alt="IT'z Me" style="height: 25vw; max-height: 160px; min-height: 90px; object-fit: cover; width: 100%;">
+                    </a>
+                    <p class="mt-2 small fw-semibold">2020</p>
+                </div>
+
+                <!-- 5 -->
+                <div class="col-6 col-md-4 col-lg-2 text-center">
+                    <a href="https://open.spotify.com/album/7EHXDcznIDHxNWTSPBf9Po?si=twGe-9lyQOSIr2d1a6QYxQ" target="_blank">
+                        <img src="midzy.jpg" class="img-fluid rounded shadow-sm" alt="MIDZY" style="height: 25vw; max-height: 160px; min-height: 90px; object-fit: cover; width: 100%;">
+                    </a>
+                    <p class="mt-2 small fw-semibold">2021</p>
+                </div>
+
+                <!-- 6 -->
+                <div class="col-6 col-md-4 col-lg-2 text-center">
+                    <a href="https://open.spotify.com/album/4lS8nhX8cplsYPzKjvhw6G?si=0oiDLYzpQVejOXONj2xAvA" target="_blank">
+                        <img src="guess who.jpg" class="img-fluid rounded shadow-sm" alt="GUESS WHO" style="height: 25vw; max-height: 160px; min-height: 90px; object-fit: cover; width: 100%;">
+                    </a>
+                    <p class="mt-2 small fw-semibold">2021</p>
+                </div>
+
+                <!-- 7 -->
+                <div class="col-6 col-md-4 col-lg-2 text-center">
+                    <a href="https://open.spotify.com/album/4U7rGOkJgtxs27H9L93Xli?si=lj84APEWToCzRpqPP4BIcA" target="_blank">
+                        <img src="loco itzy.jpg" class="img-fluid rounded shadow-sm" alt="CRAZY IN LOVE" style="height: 25vw; max-height: 160px; min-height: 90px; object-fit: cover; width: 100%;">
+                    </a>
+                    <p class="mt-2 small fw-semibold">2021</p>
+                </div>
+
+                <!-- 8 -->
+                <div class="col-6 col-md-4 col-lg-2 text-center">
+                    <a href="https://open.spotify.com/album/3OzSEoUPp5sNGtzXftotKm?si=gcT4MM-wSO25MQAtTMUtng" target="_blank">
+                        <img src="Break Ice.jpg" class="img-fluid rounded shadow-sm" alt="BREAK ICE" style="height: 25vw; max-height: 160px; min-height: 90px; object-fit: cover; width: 100%;">
+                    </a>
+                    <p class="mt-2 small fw-semibold">2021</p>
+                </div>
+
+                <!-- 9 -->
+                <div class="col-6 col-md-4 col-lg-2 text-center">
+                    <a href="https://open.spotify.com/album/64EGnoCD5NuC41OqQ3E7UK?si=zCI2aejiQISmbBpXFGM6pg" target="_blank">
+                        <img src="checkmate.jpg" class="img-fluid rounded shadow-sm" alt="CHECKMATE" style="height: 25vw; max-height: 160px; min-height: 90px; object-fit: cover; width: 100%;">
+                    </a>
+                    <p class="mt-2 small fw-semibold">2022</p>
+                </div>
+
+                <!-- 10 -->
+                <div class="col-6 col-md-4 col-lg-2 text-center">
+                    <a href="https://open.spotify.com/album/6BhKPFeQDaBldGMl1vd28h?si=Ftk-o1gQTqe5cQtgEnFuCA" target="_blank">
+                        <img src="voltage.jpg" class="img-fluid rounded shadow-sm" alt="VOLTAGE" style="height: 25vw; max-height: 160px; min-height: 90px; object-fit: cover; width: 100%;">
+                    </a>
+                    <p class="mt-2 small fw-semibold">2022</p>
+                </div>
+
+                <!-- 11 -->
+                <div class="col-6 col-md-4 col-lg-2 text-center">
+                    <a href="https://open.spotify.com/album/3xDuIhFckdZPrS38dSr5Cl?si=j5qSzefMT_OVb2iYGe51zQ" target="_blank">
+                        <img src="bla.png" class="img-fluid rounded shadow-sm" alt="Blah Blah Blah" style="height: 25vw; max-height: 160px; min-height: 90px; object-fit: cover; width: 100%;">
+                    </a>
+                    <p class="mt-2 small fw-semibold">2022</p>
+                </div>
+
+                <!-- 12 -->
+                <div class="col-6 col-md-4 col-lg-2 text-center">
+                    <a href="https://open.spotify.com/album/1KYgerdWcEqB7KbppYtdXU?si=GHveOfCrQnKjXUwFkyQusQ" target="_blank">
+                        <img src="boys like u.png" class="img-fluid rounded shadow-sm" alt="Boys Like You" style="height: 25vw; max-height: 160px; min-height: 90px; object-fit: cover; width: 100%;">
+                    </a>
+                    <p class="mt-2 small fw-semibold">2022</p>
+                </div>
+
+                <!-- 13 -->
+                <div class="col-6 col-md-4 col-lg-2 text-center">
+                    <a href="https://open.spotify.com/album/2a1ezg7hE6Dyuymv1aCnkm?si=X1BXBMzCSjyzHRbjdUB8jA" target="_blank">
+                        <img src="cheshire.jpg" class="img-fluid rounded shadow-sm" alt="CHESHIRE" style="height: 25vw; max-height: 160px; min-height: 90px; object-fit: cover; width: 100%;">
+                    </a>
+                    <p class="mt-2 small fw-semibold">2022</p>
+                </div>
+
+                <!-- 14 -->
+                <div class="col-6 col-md-4 col-lg-2 text-center">
+                    <a href="https://open.spotify.com/album/6P01cKb7sdwfnNpuMLNEik?si=-iRWhNrxQS2lOUJC6_n4Jw" target="_blank">
+                        <img src="Kill My Doubt.jpg" class="img-fluid rounded shadow-sm" alt="KILL MY DOUBT" style="height: 25vw; max-height: 160px; min-height: 90px; object-fit: cover; width: 100%;">
+                    </a>
+                    <p class="mt-2 small fw-semibold">2023</p>
+                </div>
+
+                <!-- 15 -->
+                <div class="col-6 col-md-4 col-lg-2 text-center">
+                    <a href="https://open.spotify.com/album/1kRAzoCTDLqwU6nX2I2Nmc?si=Nk3nF9hRSpGxp6ASIubPiw" target="_blank">
+                        <img src="ringo.jpg" class="img-fluid rounded shadow-sm" alt="RINGO" style="height: 25vw; max-height: 160px; min-height: 90px; object-fit: cover; width: 100%;">
+                    </a>
+                    <p class="mt-2 small fw-semibold">2023</p>
+                </div>
+
+                <!-- 16 -->
+                <div class="col-6 col-md-4 col-lg-2 text-center">
+                    <a href="https://open.spotify.com/album/4CRfobFgSG0GOzplgTI79s?si=XqkvXvr2QMSxO5-IFtSM2w" target="_blank">
+                        <img src="gold.jpg" class="img-fluid rounded shadow-sm" alt="GOLD" style="height: 25vw; max-height: 160px; min-height: 90px; object-fit: cover; width: 100%;">
+                    </a>
+                    <p class="mt-2 small fw-semibold">2024</p>
+                </div>
+
+                <!-- 17 -->
+                <div class="col-6 col-md-4 col-lg-2 text-center">
+                    <a href="https://open.spotify.com/album/57c4boNwQniM54V9Zv7zhh?si=_eTz1e_7SuSEjBQzL1zZ8Q" target="_blank">
+                        <img src="collector.jpg" class="img-fluid rounded shadow-sm" alt="Collector" style="height: 25vw; max-height: 160px; min-height: 90px; object-fit: cover; width: 100%;">
+                    </a>
+                    <p class="mt-2 small fw-semibold">2025</p>
+                </div>
+
+                <!-- 18 -->
+                <div class="col-6 col-md-4 col-lg-2 text-center">
+                    <a href="https://open.spotify.com/album/0bVAPVpPL25nIfko4O1G4J?si=5wciEKzBRBqPAhjtAQYTPQ" target="_blank">
+                        <img src="Girls Will Be Girls.jpg" class="img-fluid rounded shadow-sm" alt="Girls Will Be Girls" style="height: 25vw; max-height: 160px; min-height: 90px; object-fit: cover; width: 100%;">
+                    </a>
+                    <p class="mt-2 small fw-semibold">2025</p>
+                </div>
+
+                <!-- 19 -->
+                <div class="col-6 col-md-4 col-lg-2 text-center">
+                    <a href="https://open.spotify.com/album/7CD7NdEDOMY5Owl9MEzgRw?si=I97qdjnGSAKUUZb1Vgu-gg" target="_blank">
+                        <img src="tunnel.png" class="img-fluid rounded shadow-sm" alt="TUNNELVISION" style="height: 25vw; max-height: 160px; min-height: 90px; object-fit: cover; width: 100%;">
+                    </a>
+                    <p class="mt-2 small fw-semibold">2025</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-center py-4 bg-dark text-white mt-5">
+        <p class="mb-0 small">© 2026 ITZY Fan Website — Informatics Management</p>
+    </footer>
+
+    <!-- Bootstrap JS (cukup 1 baris, sesuai cara dosen) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <!-- Script ganti caption carousel -->
+    <script>
+        const captions = [
+            "Yuna, Chaeryoung, Ryujin, Lia, Yeji",
+            "Ryujin, Lia, Yeji, Chaeryoung, Yuna"
+        ];
+        const captionEl = document.getElementById('carouselCaption');
+        const carousel  = document.getElementById('mainCarousel');
+
+        carousel.addEventListener('slid.bs.carousel', function (e) {
+            captionEl.textContent = captions[e.to];
+        });
+    </script>
+</body>
+</html>
